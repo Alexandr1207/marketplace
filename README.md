@@ -58,5 +58,3 @@ pip install -r requirements.txt
 alembic upgrade head
 5. Запуск сервера:</br>
 uvicorn app.main:app --reload
-
-Документация API будет доступна по адресу: http://127.0.0.1:8000/docs
